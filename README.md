@@ -103,5 +103,5 @@ Functional tests verified all scenarios across both Mokxi simulation and physica
 ## 👥 Authors — Kelompok 1 (Kelas 17.6A.07)
 * **Mahmud  S**
 * **Erwin P** 
-* **Nazril F**
+* **Nazril F** [https://github.com/ferdiansyah02-cell]
 * **Fauzan N** 
