@@ -104,4 +104,4 @@ Functional tests verified all scenarios across both Mokxi simulation and physica
 * **Mahmud  S**
 * **Erwin P** 
 * **Nazril F**
-* **Fauzan Nurhamdani** 
+* **Fauzan N** 
